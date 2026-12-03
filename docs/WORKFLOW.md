@@ -10,7 +10,7 @@ Use the prompts in `prompts/codification_prompts.md`.
 
 Recommended process:
 1. Segment the profile into paragraphs.
-2. For each paragraph, prompt a strong coding LLM (Claude 3.7/4 Sonnet, GPT-4.1, Qwen3-Coder, etc.) with the codification template.
+2. For each paragraph, prompt a strong coding LLM (any current frontier coding model) with the codification template.
 3. Review and clean the generated functions.
 4. Place them in `code/characters/<character_name>.py`.
 
