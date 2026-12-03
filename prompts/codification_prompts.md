@@ -14,7 +14,7 @@ Complete the following tasks one by one:
 
 1. Explain the character logic indicated by the given profile. What character behavior can be triggered by what kind of conditions?
 
-2. Compile the character logic in this profile statement into a function parse_by_scene(scene), which takes a string scene as the input and outputs triggered character behavior (a list of string scene_statements) scene_statements. You can use a pre-defined function check_condition(scene, question) that outputs True/False/None (Unknown) to build the logic. Don't use check_condition too many times to ensure efficiency.
+2. Compile the character logic in this profile statement into a function parse_by_scene(scene), which takes a string scene as the input and outputs triggered character behavior (a list of string scene_statements) scene_statements. You can use a pre-defined function check_condition(scene, question) that returns "yes", "no", or "unknown" (see code/base.py) to build the logic. Don't use check_condition too many times to ensure efficiency.
 
 Return only the Python function.
 ```
@@ -59,7 +59,7 @@ Extract **one and only one** information block that causes the issue. The output
 ```
 The following is the codified profile that causes the issue. Revise it slightly to address the detected issue.
 
-(Pre-defined supportive function: check_condition(scene, question) outputs True/False/None (Unknown) to build the logic.)
+(Pre-defined supportive function: check_condition(scene, question) returns "yes", "no", or "unknown" (see code/base.py) to build the logic.)
 
 {code}
 ```

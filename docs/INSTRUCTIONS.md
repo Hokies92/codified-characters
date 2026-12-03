@@ -1,6 +1,8 @@
 # Operational Instructions — Codified Characters
 
-These instructions are for both the human operator and any Grok session working inside this project.
+> **Layer 2 (Codify).** This manual covers compiling a Character into code. To author a Character first, start with `docs/GETTING-STARTED.md`.
+
+These instructions are for both the human operator and any LLM session (Claude, GPT, Grok, or other) working inside this project.
 
 ## Goal
 Build and maintain agentic characters that **never break character** by converting textual profiles into executable `parse_by_scene` functions. All reasoning about character logic is pre-codified; the role-playing LLM only sees triggered statements.
